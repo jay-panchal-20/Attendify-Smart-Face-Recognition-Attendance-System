@@ -1,0 +1,1 @@
+Superuser in django : go to /admin => username:jay => password:jay

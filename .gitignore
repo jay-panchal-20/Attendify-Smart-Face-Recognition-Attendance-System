@@ -1,0 +1,19 @@
+# Node
+node_modules/
+build/
+.env
+
+# Python / Django
+__pycache__/
+*.pyc
+db.sqlite3
+venv/
+myenv_conda/
+.env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
