@@ -1,0 +1,30 @@
+.custom-navbar {
+  background: linear-gradient(90deg, #0d1b2a, #1b263b);
+  border-radius: 0 0 12px 12px;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.brand-highlight {
+  color: #00b4d8;
+}
+
+.nav-link {
+  color: #e0e0e0 !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #00b4d8 !important;
+}
+
+.btn-danger {
+  border-radius: 20px;
+}
+.navbar-nav .btn {
+  align-self: center;  /* vertically centers it */
+  margin-top: -2px;    /* fine-tune position */
+}
+

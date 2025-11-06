@@ -1,0 +1,60 @@
+/* Card background with soft gradient */
+.profile-card {
+  max-width: 900px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  transition: all 0.3s ease-in-out;
+}
+
+
+/* Profile Image */
+.profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 5px solid #ffffff;
+  background: #f0f0f0;
+  transition: transform 0.3s ease-in-out;
+}
+
+.profile-img:hover {
+  transform: scale(1.05);
+}
+
+/* Title */
+.profile-title {
+  color: #1f2937; /* dark gray */
+  border-bottom: 2px solid #00b4d8; /* green underline */
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Fields */
+.profile-field {
+  font-size: 1.1rem;
+}
+
+.profile-label {
+  width: 140px;
+  font-weight: 600;
+  color: #374151; /* darker gray */
+}
+
+.profile-value {
+  color: #6c757d; /* muted gray */
+}
+
+/* Logout button */
+.btn-outline-danger {
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-outline-danger:hover {
+  background: #dc3545;
+  color: #fff;
+  transform: scale(1.05);
+}
